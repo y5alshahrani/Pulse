@@ -64,7 +64,7 @@
 .kn li svg { position: relative; top: 1px; }
 .kn .l { color: var(--ink-2); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .kn .v { font-family: var(--f-mono); font-weight: 600; white-space: nowrap; }
-.kn .d { font-family: var(--f-mono); font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+.kn .d { font-family: var(--f-mono); font-size: 11.5px; color: var(--muted); white-space: normal; min-width: 0; overflow-wrap: anywhere; line-height: 1.4; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .rc .vd { font-size: 13px; color: var(--ink-2); border-top:.5px solid var(--line-soft); padding-top: 8px; }
 .rc .open { font-size: 13px; margin-top: auto; }
 .dims { display: grid; grid-template-columns: 48px repeat(4, minmax(0, 1fr)); gap: 3px; font-size: 11.5px; }
